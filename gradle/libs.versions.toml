@@ -1,5 +1,5 @@
 [versions]
-objectbox = "5.4.2"
+objectbox = "6.0.0-beta3"
 
 # Android plugin 9 includes Kotlin 2.2.10
 # https://developer.android.com/build/releases/agp-9-0-0-release-notes#runtime-dependency-on-kotlin-gradle-plugin
