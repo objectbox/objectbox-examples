@@ -2,8 +2,8 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     alias(libs.plugins.android.application)
-    // For ObjectBox: apply the kapt and ObjectBox plugin
-    alias(libs.plugins.android.kapt)
+    // For ObjectBox: apply the KSP and ObjectBox plugin
+    alias(libs.plugins.kotlin.ksp)
     alias(libs.plugins.objectbox)
 }
 
