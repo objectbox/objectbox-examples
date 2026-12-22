@@ -4,7 +4,7 @@ import com.android.build.api.dsl.LibraryExtension
 // Sets the Android SDK versions shared by all Android example projects.
 // Has to be applied in addition to the Android application or library plugin.
 
-val sharedCompileSdk = 36 // Android 16 (BAKLAVA)
+val sharedCompileSdk = 37 // Android 17 (CINNAMON_BUN)
 val sharedTargetSdk = 33 // Android 13 (TIRAMISU)
 
 pluginManager.withPlugin("com.android.application") {
