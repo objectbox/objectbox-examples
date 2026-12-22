@@ -2,19 +2,15 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     alias(libs.plugins.android.application)
+    id("objectbox.android-conventions")
 }
 
-val _compileSdkVersion: Int by rootProject.extra
-val _targetSdkVersion: Int by rootProject.extra
-
 android {
-    compileSdk = _compileSdkVersion
     namespace = "com.example.android_app_multimodule"
 
     defaultConfig {
         applicationId = "com.example.android_app_multimodule"
         minSdk = 23
-        targetSdk = _targetSdkVersion
         versionCode = 1
         versionName = "1.0"
 

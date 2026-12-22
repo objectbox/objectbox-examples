@@ -1,4 +1,6 @@
 pluginManagement {
+    // Convention plugins shared by the example projects
+    includeBuild("build-logic")
     repositories {
         // For Android projects
         google {

@@ -9,19 +9,13 @@ plugins {
     alias(libs.plugins.objectbox) apply false
 }
 
-buildscript {
-    // For Android projects
-    val _compileSdkVersion by extra(36) // Android 16 (BAKLAVA)
-    val _targetSdkVersion by extra(33) // Android 13 (TIRAMISU)
-}
-
 tasks.register<Zip>("zipAll") {
     description = "Helper task to quickly compress the example files into a ZIP file"
     archiveBaseName.set("objectbox-examples")
     from(rootDir) {
         exclude("**/.idea/**")
         exclude("**/build/**")
-        exclude(".gradle/**")
+        exclude("**/.gradle/**")
         exclude("**/*.iml")
         exclude("**/*.dll")
         exclude("**/*.so")

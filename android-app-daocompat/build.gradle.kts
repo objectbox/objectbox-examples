@@ -1,14 +1,11 @@
 plugins {
     alias(libs.plugins.android.application)
+    id("objectbox.android-conventions")
     alias(libs.plugins.objectbox)
 }
 
-val _compileSdkVersion: Int by rootProject.extra
-val _targetSdkVersion: Int by rootProject.extra
-
 android {
     namespace = "io.objectbox.example.daocompat"
-    compileSdk = _compileSdkVersion
 
     buildFeatures {
         buildConfig = true
@@ -17,7 +14,6 @@ android {
     defaultConfig {
         applicationId = "io.objectbox.example.daocompat"
         minSdk = 21
-        targetSdk = _targetSdkVersion
         versionCode = 1
         versionName = "1.0"
 

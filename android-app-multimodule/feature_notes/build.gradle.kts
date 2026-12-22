@@ -2,15 +2,12 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     alias(libs.plugins.android.library)
+    id("objectbox.android-conventions")
     alias(libs.plugins.kotlin.ksp)
     alias(libs.plugins.objectbox)
 }
 
-val _compileSdkVersion: Int by rootProject.extra
-val _targetSdkVersion: Int by rootProject.extra
-
 android {
-    compileSdk = _compileSdkVersion
     namespace = "com.example.feature_notes"
 
     defaultConfig {

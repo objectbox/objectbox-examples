@@ -2,16 +2,13 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
     alias(libs.plugins.android.application)
+    id("objectbox.android-conventions")
     alias(libs.plugins.kotlin.ksp)
     alias(libs.plugins.objectbox)
 }
 
-val _compileSdkVersion: Int by rootProject.extra
-val _targetSdkVersion: Int by rootProject.extra
-
 android {
     namespace = "io.objectbox.example.android_app_multiprocess"
-    compileSdk = _compileSdkVersion
 
     buildFeatures {
         buildConfig = true
@@ -21,7 +18,6 @@ android {
     defaultConfig {
         applicationId = "io.objectbox.example.android_app_multiprocess"
         minSdk = 21
-        targetSdk = _targetSdkVersion
         versionCode = 1
         versionName = "1.0"
     }
