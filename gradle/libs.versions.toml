@@ -8,7 +8,7 @@ agp = "9.5.3" # https://developer.android.com/build/releases/gradle-plugin
 kotlin = "2.2.10" # https://kotlinlang.org/docs/gradle-configure-project.html#apply-the-plugin
 # Coroutines 1.10.2 is compatible with Kotlin 2.0.0
 coroutines = "1.10.2" # https://github.com/Kotlin/kotlinx.coroutines/releases
-ksp = "2.3.12" # https://github.com/google/ksp/releases
+ksp = "2.3.14" # https://github.com/google/ksp/releases
 
 activityKtx = "1.10.1"
 appcompat = "1.7.1"
