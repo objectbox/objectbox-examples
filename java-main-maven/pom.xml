@@ -18,7 +18,7 @@
         Specify the version of ObjectBox dependencies.
         Note: the Maven plugin version is different, see below.
         -->
-        <objectboxVersion>6.0.0-beta3</objectboxVersion>
+        <objectboxVersion>6.0.0-rc.2</objectboxVersion>
     </properties>
 
     <dependencies>

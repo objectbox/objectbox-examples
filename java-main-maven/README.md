@@ -41,7 +41,7 @@ We recommend to add a property to specify the ObjectBox version:
 
 ```xml
 <properties>
-    <objectboxVersion>5.4.2</objectboxVersion>
+    <objectboxVersion>6.0.0-rc.2</objectboxVersion>
 </properties>
 ```
 
