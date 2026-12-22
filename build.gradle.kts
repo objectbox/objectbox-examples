@@ -11,8 +11,8 @@ plugins {
 
 buildscript {
     // For Android projects
-    val _compileSdkVersion by extra(35) /* Android 15 */
-    val _targetSdkVersion by extra(33) /* Android 13 (TIRAMISU) */
+    val _compileSdkVersion by extra(36) // Android 16 (BAKLAVA)
+    val _targetSdkVersion by extra(33) // Android 13 (TIRAMISU)
 }
 
 tasks.register<Zip>("zipAll") {
