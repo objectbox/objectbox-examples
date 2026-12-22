@@ -3,7 +3,7 @@ objectbox = "6.0.0-rc.2"
 
 # Android plugin 9 includes Kotlin 2.2.10
 # https://developer.android.com/build/releases/agp-9-0-0-release-notes#runtime-dependency-on-kotlin-gradle-plugin
-agp = "9.3.0" # https://developer.android.com/build/releases/gradle-plugin
+agp = "9.5.3" # https://developer.android.com/build/releases/gradle-plugin
 # Note: when updating make sure to update coroutines dependency to be compatible
 kotlin = "2.2.10" # https://kotlinlang.org/docs/gradle-configure-project.html#apply-the-plugin
 # Coroutines 1.10.2 is compatible with Kotlin 2.0.0
